@@ -1,18 +1,18 @@
-# 🛡️ Aegis Analytics // Enterprise Fraud Console
+# 🛡️ Aegis Analytics — Fraud Monitoring Dashboard (demo)
 
 ---
 
 # 📌 Overview
 
-This project simulates a real-world banking fraud monitoring system capable of:
+This is a **demo** fraud-monitoring dashboard (not a banking system). It shows:
 
 - Detecting suspicious transactions
 - Predicting fraud probability
-- Monitoring live transaction analytics
+- Monitoring transaction analytics on demo data
 - Generating downloadable fraud reports
 - Visualizing business intelligence insights
 
-The application uses a Random Forest Machine Learning model trained on transaction behavior data.
+The application uses a Random Forest model trained on **synthetic transaction data generated in `train_model.py`** (3,000 rows, fraud label drawn randomly at 7%), so scores demonstrate the dashboard flow only — they are not evidence of real fraud-detection performance.
 
 ---
 
@@ -23,10 +23,10 @@ The application uses a Random Forest Machine Learning model trained on transacti
 - Fraud Probability Scoring
 - Risk Analysis Engine
 - Feature Importance Visualization
-- Real-Time Fraud Predictions
+- Fraud probability scoring for entered transactions
 
 ## ✅ Dashboard Features
-- Modern Enterprise UI
+- Streamlit UI
 - Multi-Page Navigation
 - KPI Cards
 - Interactive Charts
@@ -60,33 +60,29 @@ The application uses a Random Forest Machine Learning model trained on transacti
 # 📂 Project Structure
 
 ```bash
-enterprise-ai-fraud-dashboard/
+Aegis-Analytics/
 │
-├── app.py
+├── ai-fraud-dashboard.py
 ├── train_model.py
-├── fraud_dataset.csv
 ├── fraud_model.pkl
 ├── scaler.pkl
 ├── requirements.txt
-├── README.md
-├── pages/
-├── assets/
-└── reports/
+└── README.md
 ⚙ Installation
 1️⃣ Clone Repository
-git clone <your-repo-link>
-cd enterprise-ai-fraud-dashboard
+git clone https://github.com/PrathamDodhiwala/Aegis-Analytics.git
+cd Aegis-Analytics
 2️⃣ Install Dependencies
 pip install -r requirements.txt
 3️⃣ Train Model
 python train_model.py
 4️⃣ Run Application
-streamlit run app.py
+streamlit run ai-fraud-dashboard.py
 📊 Dashboard Sections
 🏠 Dashboard
 KPI monitoring
 Fraud distribution
-Live transaction tracking
+Transaction tracking (demo data)
 Risk analysis charts
 📈 Analytics
 Fraud trends
@@ -114,4 +110,4 @@ SHAP Explainability
 
 Pratham Dodhiwala
 
-AI & Data Science Portfolio Project
+Data Science portfolio demo — synthetic data
